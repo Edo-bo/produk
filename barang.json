@@ -1,0 +1,34 @@
+[
+  {
+    "id": 1,
+    "nama": "Laptop Gaming X15",
+    "harga": 14500000,
+    "stok": 12,
+    "status": "open",
+    "deskripsi": "Laptop gaming high performance dengan prosesor Intel Core i7 generasi terbaru, RAM 16GB, SSD 512GB, dan kartu grafis NVIDIA RTX 3060. Cocok untuk gaming berat maupun pekerjaan multimedia."
+  },
+  {
+    "id": 2,
+    "nama": "Headset Wireless Pro",
+    "harga": 750000,
+    "stok": 34,
+    "status": "open",
+    "deskripsi": "Headset wireless dengan kualitas suara jernih, bass kuat, serta dilengkapi dengan mikrofon noise-cancelling. Baterai tahan hingga 20 jam pemakaian."
+  },
+  {
+    "id": 3,
+    "nama": "Keyboard Mechanical RGB",
+    "harga": 550000,
+    "stok": 0,
+    "status": "close",
+    "deskripsi": "Keyboard mechanical dengan switch Blue, lampu RGB yang bisa diatur, serta build quality yang solid. Ideal untuk gaming maupun produktivitas."
+  },
+  {
+    "id": 4,
+    "nama": "Kursi Gaming Comfort X",
+    "harga": 2200000,
+    "stok": 7,
+    "status": "open",
+    "deskripsi": "Kursi gaming ergonomis dengan sandaran tinggi, bantalan empuk, dan fitur reclining hingga 165°. Cocok untuk menemani sesi gaming panjang maupun bekerja seharian."
+  }
+]
