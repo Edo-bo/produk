@@ -4,7 +4,7 @@
     "nama": "Laptop Gaming X15",
     "harga": 14500000,
     "stok": 12,
-    "status": "open",
+    "status": "close",
     "deskripsi": "Laptop gaming high performance dengan prosesor Intel Core i7 generasi terbaru, RAM 16GB, SSD 512GB, dan kartu grafis NVIDIA RTX 3060. Cocok untuk gaming berat maupun pekerjaan multimedia."
   },
   {
@@ -19,8 +19,8 @@
     "id": 3,
     "nama": "Keyboard Mechanical RGB",
     "harga": 550000,
-    "stok": 0,
-    "status": "close",
+    "stok": 1255,
+    "status": "open",
     "deskripsi": "Keyboard mechanical dengan switch Blue, lampu RGB yang bisa diatur, serta build quality yang solid. Ideal untuk gaming maupun produktivitas."
   },
   {
